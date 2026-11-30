@@ -25,8 +25,7 @@ main {
 
     background-color: var(--bege);
 
-    border: clamp(5px, 1vw, 10px)
-            solid var(--vermelho);
+    border: clamp(5px, 1vw, 10px) solid var(--vermelho);
 
     border-radius: clamp(25px, 5vw, 50px);
 
@@ -57,9 +56,7 @@ main {
     font-size: clamp(1.3rem, 3vw, 2.5rem);
 
     margin:
-        clamp(15px, 3vw, 30px)
-        0
-        clamp(12px, 2vw, 25px);
+        clamp(15px, 3vw, 30px) 0 clamp(12px, 2vw, 25px);
 
     text-align: center;
 }
@@ -107,8 +104,7 @@ main {
     background-color: var(--vermelho);
 
     padding:
-        clamp(7px, 1.5vw, 15px)
-        clamp(12px, 2vw, 25px);
+        clamp(7px, 1.5vw, 15px) clamp(12px, 2vw, 25px);
 
     border-radius: 999px;
 
@@ -185,7 +181,7 @@ main {
 
 /* DUAS COLUNAS */
 
-.atualidade .bloco > * {
+.atualidade .bloco>* {
     flex: 1 1 0;
 
     min-width: 0;
@@ -267,8 +263,7 @@ main {
 
     .atualidade {
         padding:
-            clamp(25px, 4vw, 55px)
-            clamp(30px, 5vw, 70px);
+            clamp(25px, 4vw, 55px) clamp(30px, 5vw, 70px);
     }
 
     /* TÍTULO */
@@ -285,6 +280,61 @@ main {
 
     .atualidade .bloco:nth-child(2) .texto {
         flex: 1 1 0;
+    }
+
+    /* Referências */
+
+    .atualidade .referencias {
+        margin-top: 24px;
+        padding: 14px 10px 4px;
+        border-top: 1px solid rgba(132, 25, 25, 0.25);
+        text-align: left;
+    }
+
+    .atualidade .referencias h3 {
+        color: #713434;
+        font-size: 2rem;
+        text-align: left;
+        margin: 0 0 8px;
+    }
+
+    .atualidade .referencias ol {
+        list-style: decimal;
+        margin: 0;
+        padding-left: 20px;
+        color: gray;
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    .atualidade .referencias a {
+        color: inherit;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+
+    /* Botão voltar */
+
+    .botao-voltar {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+        width: fit-content;
+        margin: 40px auto 10px;
+        padding: 12px 28px;
+        background-color: #841919;
+        color: #FFF5E2;
+        border-radius: 360px;
+        font-family: 'Inria Serif', serif;
+        font-size: 1.5rem;
+        font-weight: 700;
+        text-decoration: none;
+    }
+
+    .botao-voltar:hover,
+    .botao-voltar:focus-visible {
+        background-color: #713434;
     }
 }
 
@@ -360,7 +410,7 @@ main {
         padding: 18px 0;
     }
 
-    .atualidade .bloco > * {
+    .atualidade .bloco>* {
         flex: 0 1 auto;
 
         width: 100%;
@@ -402,6 +452,39 @@ main {
         height: auto;
 
         margin: 0 auto;
+    }
+
+    .referencias {
+        margin-top: 16px;
+        padding: 12px 4px 0;
+    }
+
+    .referencias h3,
+    .atualidade .referencias h3 {
+        font-size: 1.2rem;
+    }
+
+    .referencias ol {
+        padding-left: 20px;
+        font-size: 1.1rem;
+        line-height: 1.5;
+    }
+
+    .referencias li {
+        margin-bottom: 10px;
+    }
+
+    .referencias a {
+        overflow-wrap: anywhere;
+    }
+
+    .botao-voltar {
+        box-sizing: border-box;
+        width: 100%;
+        margin: 24px auto 8px;
+        padding: 12px 16px;
+        font-size: 1.25rem;
+        text-align: center;
     }
 }
 
