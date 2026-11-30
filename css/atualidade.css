@@ -460,7 +460,7 @@ main {
     }
 
     .referencias h3,
-    .atualidade .referencias h3 {
+    .cuneiforme .referencias h3 {
         font-size: 1.2rem;
     }
 
@@ -477,6 +477,7 @@ main {
     .referencias a {
         overflow-wrap: anywhere;
     }
+
 
     .botao-voltar {
         box-sizing: border-box;
